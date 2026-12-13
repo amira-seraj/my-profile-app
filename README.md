@@ -66,27 +66,32 @@ The application supports Arabic and English languages, as well as light and dark
 
 ## Project Structure
 
-lib/
-├── main.dart
-├── data/
-│   └── profile_data.dart
-├── l10n/
-│   ├── app_ar.arb
-│   └── app_en.arb
-├── screens/
-│   ├── home_screen.dart
-│   ├── project_details_screen.dart
-│   └── splash_screen.dart
-└── utils/
-    ├── app_colors.dart
-    └── app_theme.dart
-
-assets/
-└── images/
-    ├── app_icon.png
-    └── profile.png
-
-screenshots/
+my_profile_app/
+│
+├── lib/
+│   ├── main.dart
+│   ├── data/
+│   │   └── profile_data.dart
+│   ├── l10n/
+│   │   ├── app_ar.arb
+│   │   └── app_en.arb
+│   ├── screens/
+│   │   ├── home_screen.dart
+│   │   ├── project_details_screen.dart
+│   │   └── splash_screen.dart
+│   └── utils/
+│       ├── app_colors.dart
+│       └── app_theme.dart
+│
+├── assets/
+│   └── images/
+│       ├── app_icon.png
+│       └── profile.png
+│
+├── screenshots/
+│
+├── pubspec.yaml
+└── README.md
 
 ## Getting Started
 
