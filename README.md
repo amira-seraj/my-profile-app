@@ -106,7 +106,7 @@ my_profile_app/
 1. Clone the repository:
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/amira-seraj/my-profile-app.git
 ```
 
 2. Navigate to the project directory:
